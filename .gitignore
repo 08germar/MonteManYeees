@@ -39,3 +39,8 @@
 
 # debug information files
 *.dwo
+
+
+# Meine Ignores
+.pio
+.vscode
